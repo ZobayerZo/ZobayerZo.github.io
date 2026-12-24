@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Zobayer | Machine learning and AI engineer</title>
+<meta name="description" content="Md. Zobayer is a Computer Science graduate from BRAC University (CGPA 3.81) who builds and deploys machine learning systems for satellite imagery, language and forecasting. See the live projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Md. Zobayer | Machine learning and AI engineer">
+<meta property="og:description" content="Three deployed machine learning projects, a research thesis and a CGPA of 3.81. Open to research, study and ML roles.">
+<meta property="og:image" content="images/zobayer.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#000000">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23181818'/><rect x='5' y='13' width='6' height='6' rx='2' fill='%23FFFFFF'/><rect x='13' y='13' width='6' height='6' rx='2' fill='%239B9B9B'/><rect x='21' y='13' width='6' height='6' rx='2' fill='%23313131'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--s0:0;--s25:2px;--s50:4px;--s75:8px;--s100:12px;--s200:16px;--s300:24px;--s400:32px;--s500:40px;--s600:48px;--s700:64px;--s800:80px;--s900:96px;
+--bg:#000000;--alt:#131209;--card:#181818;--card2:#1F1F1F;--line:#272727;--line2:#313131;--t:#FFFFFF;--t2:#C8C8C8;--t3:#9B9B9B;
+--v:#FF9A70;--c:#5EEAD4;--p:#FFC4A3;--a:#2DD4BF;--l:#FFD9C2;--f:'Geist',system-ui,sans-serif;--ease:cubic-bezier(0.22,1,0.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--s800)}
+body{background:var(--bg);color:var(--t);font:400 16px/24px var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+ul{list-style:none}
+:focus-visible{outline:2px solid #fff;outline-offset:var(--s50);border-radius:var(--s50)}
+svg.i{width:1.25em;height:1.25em;fill:currentColor;flex:none}
+/* text styles */
+.heading-1{font:600 60px/60px var(--f);letter-spacing:-.02em}
+.heading-2{font:600 48px/48px var(--f);letter-spacing:-.02em}
+.heading-3{font:600 36px/40px var(--f);letter-spacing:-.015em}
+.heading-5{font:600 24px/32px var(--f)}
+.heading-6{font:600 20px/28px var(--f)}
+.title-1{font:500 20px/28px var(--f)}
+.title-2{font:500 18px/28px var(--f)}
+.title-3{font:500 16px/24px var(--f)}
+.title-4{font:500 14px/20px var(--f)}
+.body-1{font:600 16px/24px var(--f)}
+.body-3{font:400 16px/24px var(--f)}
+.body-4{font:600 14px/20px var(--f)}
+.body-6{font:400 14px/20px var(--f)}
+.button-md{font:600 16px/24px var(--f)}
+.button-sm{font:600 14px/20px var(--f)}
+.caption-1{font:500 14px/20px var(--f)}
+.caption-2{font:400 14px/20px var(--f)}
+.caption-4{font:500 12px/16px var(--f)}
+h1,h2,h3,.heading-1,.heading-2,.heading-3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.mute{color:var(--t3)}.soft{color:var(--t2)}
+/* layout */
+.w{max-width:1120px;margin:0 auto;padding:0 var(--s300)}
+section{padding:var(--s900) 0;position:relative;overflow:hidden}.w{position:relative;z-index:1}
+section.alt{background:var(--alt)}
+.sh{display:flex;flex-direction:column;gap:var(--s100);margin-bottom:var(--s600);max-width:680px}
+.sh p{color:var(--t2)}
+.skip{position:absolute;left:var(--s200);top:-96px;background:#fff;color:#000;padding:var(--s75) var(--s100);border-radius:8px;z-index:30}
+.skip:focus{top:var(--s200)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:var(--s75);padding:var(--s75) var(--s100);border-radius:8px;border:1px solid var(--line2);background:var(--card);color:var(--t);transition:background-color .3s var(--ease),transform .5s var(--ease),opacity .3s var(--ease)}
+.btn:hover{background:var(--card2);transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn.p{position:relative;overflow:hidden;background:#fff;color:#000;border-color:#fff;box-shadow:0 0 32px rgba(255,154,112,.45)}.btn.p::after{content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;background:rgba(255,154,112,.35);transform:skewX(-20deg);transition:transform .7s var(--ease)}.btn.p:hover::after{transform:translateX(480%) skewX(-20deg)}.btn.p:hover{opacity:.88;background:#fff}
+.btn.sm{padding:var(--s75) var(--s100)}
+/* nav */
+.nav{position:fixed;top:var(--s200);left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:var(--s300);padding:var(--s75) var(--s75) var(--s75) var(--s200);border-radius:9999px;background:rgba(24,24,24,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line2);max-width:calc(100% - var(--s400))}
+.nav .logo{margin-right:var(--s100)}
+.nav .links{display:flex;gap:var(--s50)}
+.nav .links a{padding:var(--s50) var(--s100);border-radius:9999px;color:var(--t3);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav .links a:hover,.nav .links a[aria-current=true]{color:var(--t);background:var(--card2)}
+.nav .btn{border-radius:9999px}
+.tg{display:none;width:40px;height:32px;background:none;border:0;position:relative;border-radius:9999px}
+.tg span{position:absolute;left:var(--s100);right:var(--s100);height:2px;background:#fff;border-radius:2px;transition:transform .5s var(--ease)}
+.tg span:nth-child(1){top:11px}.tg span:nth-child(2){top:19px}
+.tg[aria-expanded=true] span:nth-child(1){transform:translateY(4px) rotate(45deg)}
+.tg[aria-expanded=true] span:nth-child(2){transform:translateY(-4px) rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:15;background:rgba(0,0,0,.92);backdrop-filter:blur(32px);-webkit-backdrop-filter:blur(32px);display:flex;flex-direction:column;justify-content:center;gap:var(--s200);padding:var(--s900) var(--s400);opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+.mm.o{opacity:1;visibility:visible}
+.mm a{opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:0s}
+.mm.o a{opacity:1;transform:none;transition-delay:calc(var(--n)*60ms)}
+/* hero */
+.hero{padding:var(--s900) 0 var(--s800)}
+.hg{display:grid;grid-template-columns:1.5fr 1fr;gap:var(--s600);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:var(--s75);padding:var(--s50) var(--s100);border-radius:9999px;border:1px solid var(--line2);background:var(--card);color:var(--t2);margin-bottom:var(--s300)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#fff}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#FFFFFF,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:var(--s300)}
+.hero .sub{max-width:680px;color:var(--t2);margin-bottom:var(--s400)}
+.proof{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:var(--s400);margin-top:var(--s500)}
+.proof b{display:block;color:var(--ac)}
+.stage{position:relative;justify-self:end;width:100%;max-width:380px}
+.ring{position:relative;border-radius:24px;padding:2px;overflow:hidden;transition:transform .5s var(--ease);will-change:transform}
+.ring::before{content:"";position:absolute;inset:-60%;background:conic-gradient(#FF9A70,#5EEAD4,#FFD9C2,#2DD4BF,#FF9A70);animation:spin 9s linear infinite}
+.photo{position:relative;padding:var(--s75);background:var(--card);border-radius:24px}
+.photo .f{aspect-ratio:4/5;border-radius:16px;background:var(--card2);display:grid;place-items:center;position:relative;overflow:hidden;color:var(--line2)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fc{position:absolute;z-index:2;display:flex;gap:var(--s75);align-items:center;padding:var(--s75) var(--s100);border-radius:9999px;background:rgba(24,24,24,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line2);animation:fl 6s cubic-bezier(.22,1,.36,1) infinite alternate}
+.fc svg{color:var(--ac)}
+.c1{left:-32px;top:12%;--ac:var(--c)}.c2{right:-24px;top:46%;--ac:var(--v);animation-delay:-2s}.c3{left:-16px;bottom:8%;--ac:var(--c);animation-delay:-4s}
+.orb{position:absolute;border-radius:50%;background:var(--oc,var(--v));filter:blur(90px);opacity:.3;pointer-events:none;animation:drift 20s cubic-bezier(.22,1,.36,1) infinite alternate;will-change:transform}
+.hl{background:linear-gradient(90deg,#FFD9C2,#FF9A70);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl2{color:var(--c)}
+.dots{position:absolute;inset:0;opacity:.5;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23313131'/%3E%3C/svg%3E");-webkit-mask-image:radial-gradient(ellipse at 30% 30%,#000,transparent 70%);mask-image:radial-gradient(ellipse at 30% 30%,#000,transparent 70%)}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:30;pointer-events:none}
+.prog i{display:block;height:100%;background:#FF9A70;transform:scaleX(0);transform-origin:0 50%}
+.mq{background:var(--alt);padding:var(--s300) 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .tr{display:flex;gap:var(--s600);width:max-content;animation:mq 45s linear infinite}
+.mq:hover .tr{animation-play-state:paused}
+.mq span{display:inline-flex;align-items:center;gap:var(--s75);color:var(--t2);white-space:nowrap}
+.mq span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.mq span:nth-child(odd){--ac:var(--v)}.mq span:nth-child(even){--ac:var(--c)}
+.card:nth-child(even){--ac:var(--c)}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--ac) 24%,transparent),transparent 70%);transition:opacity .5s var(--ease)}
+.card:hover::after{opacity:1}.card:hover{border-color:color-mix(in srgb,var(--ac) 55%,#272727)}
+.chips span{transition:color .3s var(--ease),border-color .3s var(--ease)}.card:hover .chips span{border-color:color-mix(in srgb,var(--ac) 45%,#313131)}
+#about .sh>span{color:var(--c)}#projects .sh>span{color:var(--v)}#research .sh>span{color:var(--c)}
+.step .n{background:var(--ac);color:#000}
+.cbox{background:var(--card);border:1px solid var(--line2);border-radius:24px;padding:var(--s500) var(--s300);max-width:800px;margin:0 auto;position:relative;overflow:hidden}
+.mailbig{display:inline-block;margin-bottom:var(--s300);overflow-wrap:anywhere;color:#FFC4A3;transition:opacity .3s var(--ease)}
+.mailbig:hover{opacity:.8}
+#cm{min-height:20px;margin-top:var(--s200);color:var(--l)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fl{to{transform:translateY(-10px)}}
+@keyframes drift{to{transform:translate3d(60px,40px,0) scale(1.15)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* tagline */
+.tag{padding:var(--s900) 0}
+.tag p{max-width:680px}
+.tag .wd{opacity:.3;transition:opacity .5s var(--ease)}.tag .wd.on{opacity:1}
+/* cards & grids */
+.card{--ac:var(--v);position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:var(--s300);display:flex;flex-direction:column;gap:var(--s100);transition:background-color .3s var(--ease),transform .5s var(--ease)}
+.card:hover{background:var(--card2);transform:translateY(-4px)}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s200)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s200)}
+.ic{color:var(--ac);width:40px;height:40px;border-radius:9999px;background:var(--card2);border:1px solid var(--line2);display:grid;place-items:center;font-size:20px}
+.stats{display:flex;gap:var(--s300);flex-wrap:wrap}
+.stats b{display:block;color:var(--ac,#fff)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s75)}
+.chips span{border:1px solid var(--line2);border-radius:9999px;padding:var(--s25) var(--s100);color:var(--t2)}
+.card ul{display:flex;flex-direction:column;gap:var(--s75);color:var(--t2)}
+.card li{padding-left:var(--s200);position:relative}.card li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:var(--t3)}
+.card .btn{align-self:flex-start;margin-top:auto}
+.steps{counter-reset:s}
+.step .n{width:32px;height:32px;border-radius:9999px;background:#fff;color:#000;display:grid;place-items:center}
+/* tabs */
+.tabs{display:inline-flex;flex-wrap:wrap;gap:var(--s50);padding:var(--s50);border-radius:24px;background:var(--card);border:1px solid var(--line);margin-bottom:var(--s400)}
+.tabs button{padding:var(--s75) var(--s200);border:0;background:none;border-radius:9999px;color:var(--t3);font:500 14px/20px var(--f);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.tabs button:hover{color:var(--t)}
+.tabs button[aria-selected=true]{background:#fff;color:#000}
+.js .panel[hidden]{display:none}
+.panel{animation:pin .5s var(--ease) both}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}}
+.panel>p,.panel .txt p{color:var(--t2);max-width:640px;margin-bottom:var(--s200)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:var(--s200)}
+.tl{display:flex;flex-direction:column;gap:var(--s200)}
+.tl div{display:grid;grid-template-columns:96px 1fr;gap:var(--s200)}
+.tl time{color:var(--t3)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:var(--s75) var(--s75) var(--s75) 0;border-bottom:1px solid var(--line)}th{color:var(--t3);font-weight:500}
+dl.sk{display:flex;flex-direction:column;gap:var(--s100)}
+/* faq */
+.faq{display:flex;flex-direction:column;gap:var(--s75);max-width:800px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;transition:background-color .3s var(--ease)}
+details[open],details:hover{background:var(--card2)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--s200);padding:var(--s200) var(--s300);cursor:pointer;border-radius:12px}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .5s var(--ease)}details[open] summary svg{transform:rotate(45deg)}
+details p{padding:0 var(--s300) var(--s200);color:var(--t2);max-width:680px;animation:pin .5s var(--ease) both}
+/* cta + footer */
+.cta{text-align:center}
+.cta .sh{margin:0 auto var(--s400);align-items:center}
+.contact{display:flex;gap:var(--s100);justify-content:center;flex-wrap:wrap}
+footer{padding:var(--s400) 0;color:var(--t3)}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:var(--s200);flex-wrap:wrap}
+footer .fl{display:flex;gap:var(--s200);align-items:center}
+footer a,footer button{background:none;border:0;color:var(--t3);transition:color .3s var(--ease)}footer a:hover,footer button:hover{color:var(--t)}
+dialog{margin:auto;background:var(--card);color:var(--t);border:1px solid var(--line2);border-radius:16px;padding:var(--s300);max-width:520px;width:calc(100% - var(--s400))}
+dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(8px)}
+dialog h2{margin-bottom:var(--s100)}dialog p{color:var(--t2);margin-bottom:var(--s200)}
+.psel{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s200);margin-bottom:var(--s300)}
+.pbtn{text-align:left;font:inherit;color:inherit;width:100%;cursor:pointer;align-items:flex-start}
+.pbtn[aria-selected=true]{background:var(--card2);border-color:var(--ac)}
+.pp{display:flex;flex-direction:column;gap:var(--s200)}
+.js .pp[hidden]{display:none}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s200)}
+.pgrid .card:hover{transform:none}
+.btns{display:flex;flex-wrap:wrap;gap:var(--s75);margin-top:auto}
+.btns .btn{margin:0}
+.tw{overflow-x:auto}.tw table{min-width:340px}
+.card ol.flow{display:flex;flex-direction:column;gap:var(--s200);color:var(--t2);counter-reset:f}
+.card ol.flow li{display:grid;grid-template-columns:32px 1fr;gap:var(--s100);padding-left:0;counter-increment:f}
+.card ol.flow li::before{content:counter(f);position:static;width:32px;height:32px;border-radius:9999px;background:var(--card2);border:1px solid var(--line2);display:grid;place-items:center;color:var(--ac);font:600 14px/20px var(--f)}
+.pgrid .card b{color:var(--t)}
+/* reveals */
+.js .rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){.psel,.pgrid{grid-template-columns:1fr}.stage{justify-self:start;max-width:300px}.c1{left:8px}.c2{right:8px;top:auto;bottom:12%}.c3{left:8px}.hg,.two,.g2,.g3{grid-template-columns:1fr}.proof{grid-template-columns:repeat(2,auto)}}
+@media(max-width:760px){.nav .links,.nav>.btn{display:none}.tg{display:block}.nav{gap:var(--s100);padding-right:var(--s75)}}
+@media(max-width:640px){
+.heading-1{font-size:36px;line-height:40px}.heading-2{font-size:30px;line-height:36px}.heading-3{font-size:24px;line-height:32px}
+.br{display:none}section{padding:var(--s800) 0}.hero{padding-top:var(--s800)}.tl div{grid-template-columns:1fr;gap:0}.tabs{border-radius:16px}}
+@media(prefers-reduced-motion:reduce){.orb,.fc,.ring::before,.mq .tr{animation:none}.mq .tr{flex-wrap:wrap;width:auto;justify-content:center;padding:0 var(--s300)}.ring{transition:none}.btn.p::after{display:none}
+html{scroll-behavior:auto}.panel,details p{animation:none}
+.js .rv{transform:none;transition:opacity .3s linear}.card:hover,.btn:hover{transform:none}
+.mm a{transform:none}.tag .wd{opacity:1;transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="brain" viewBox="0 0 256 256"><path d="M248,124a56.11,56.11,0,0,0-32-50.61V72a48,48,0,0,0-88-26.49A48,48,0,0,0,40,72v1.39a56,56,0,0,0,0,101.2V176a48,48,0,0,0,88,26.49A48,48,0,0,0,216,176v-1.41A56.09,56.09,0,0,0,248,124ZM88,208a32,32,0,0,1-31.81-28.56A55.87,55.87,0,0,0,64,180h8a8,8,0,0,0,0-16H64A40,40,0,0,1,50.67,86.27,8,8,0,0,0,56,78.73V72a32,32,0,0,1,64,0v68.26A47.8,47.8,0,0,0,88,128a8,8,0,0,0,0,16,32,32,0,0,1,0,64Zm104-44h-8a8,8,0,0,0,0,16h8a55.87,55.87,0,0,0,7.81-.56A32,32,0,1,1,168,144a8,8,0,0,0,0-16,47.8,47.8,0,0,0-32,12.26V72a32,32,0,0,1,64,0v6.73a8,8,0,0,0,5.33,7.54A40,40,0,0,1,192,164Zm16-52a8,8,0,0,1-8,8h-4a36,36,0,0,1-36-36V80a8,8,0,0,1,16,0v4a20,20,0,0,0,20,20h4A8,8,0,0,1,208,112ZM60,120H56a8,8,0,0,1,0-16h4A20,20,0,0,0,80,84V80a8,8,0,0,1,16,0v4A36,36,0,0,1,60,120Z"/></symbol><symbol id="chart-line-up" viewBox="0 0 256 256"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V48a8,8,0,0,1,16,0V156.69l50.34-50.35a8,8,0,0,1,11.32,0L128,132.69,180.69,80H160a8,8,0,0,1,0-16h40a8,8,0,0,1,8,8v40a8,8,0,0,1-16,0V91.31l-58.34,58.35a8,8,0,0,1-11.32,0L96,123.31l-56,56V200H224A8,8,0,0,1,232,208Z"/></symbol><symbol id="code" viewBox="0 0 256 256"><path d="M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z"/></symbol><symbol id="compass" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM172.42,72.84l-64,32a8.05,8.05,0,0,0-3.58,3.58l-32,64A8,8,0,0,0,80,184a8.1,8.1,0,0,0,3.58-.84l64-32a8.05,8.05,0,0,0,3.58-3.58l32-64a8,8,0,0,0-10.74-10.74ZM138,138,97.89,158.11,118,118l40.15-20.07Z"/></symbol><symbol id="copy" viewBox="0 0 256 256"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></symbol><symbol id="download-simple" viewBox="0 0 256 256"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></symbol><symbol id="envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="flask" viewBox="0 0 256 256"><path d="M221.69,199.77,160,96.92V40h8a8,8,0,0,0,0-16H88a8,8,0,0,0,0,16h8V96.92L34.31,199.77A16,16,0,0,0,48,224H208a16,16,0,0,0,13.72-24.23ZM110.86,103.25A7.93,7.93,0,0,0,112,99.14V40h32V99.14a7.93,7.93,0,0,0,1.14,4.11L183.36,167c-12,2.37-29.07,1.37-51.75-10.11-15.91-8.05-31.05-12.32-45.22-12.81ZM48,208l28.54-47.58c14.25-1.74,30.31,1.85,47.82,10.72,19,9.61,35,12.88,48,12.88a69.89,69.89,0,0,0,19.55-2.7L208,208Z"/></symbol><symbol id="github-logo" viewBox="0 0 256 256"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></symbol><symbol id="graduation-cap" viewBox="0 0 256 256"><path d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol><symbol id="linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol><symbol id="map-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol><symbol id="plus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></symbol><symbol id="shield-check" viewBox="0 0 256 256"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></symbol><symbol id="stack" viewBox="0 0 256 256"><path d="M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z"/></symbol></svg>
+<div class="prog" aria-hidden="true"><i></i></div>
+<a class="skip button-sm" href="#main">Skip to content</a>
+
+<header>
+<nav class="nav" aria-label="Main">
+ <a class="logo body-1" href="#top">Zobayer</a>
+ <div class="links caption-1"><a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+ <a class="btn p sm button-sm" href="documents/CV.pdf"><svg class="i"><use href="#download-simple"/></svg>CV</a>
+ <button class="tg" aria-expanded="false" aria-controls="mm" aria-label="Open menu"><span></span><span></span></button>
+</nav>
+<div class="mm heading-3" id="mm" aria-hidden="true">
+ <a style="--n:0" href="#about">About</a><a style="--n:1" href="#projects">Projects</a><a style="--n:2" href="#research">Research</a><a style="--n:3" href="#faq">FAQ</a><a style="--n:4" href="#contact">Contact</a><a style="--n:5" href="documents/CV.pdf">Download CV</a>
+</div>
+</header>
+
+<main id="main">
+<section class="hero" id="top"><div class="dots" aria-hidden="true"></div><i class="orb" aria-hidden="true" style="--oc:#FF9A70;left:-8%;top:-12%;width:460px;height:460px"></i><i class="orb" aria-hidden="true" style="--oc:#5EEAD4;right:-6%;top:10%;width:380px;height:380px;animation-delay:-6s"></i><i class="orb" aria-hidden="true" style="--oc:#FFC4A3;left:35%;bottom:-18%;width:320px;height:320px;animation-delay:-11s"></i><div class="w hg">
+<div>
+ <div class="pill caption-1"><i></i>Open to research, study and ML roles</div>
+ <h1 class="heading-1">Machine learning<br class="br"> that turns <span class="hl">raw data</span><br class="br"> into <span class="hl2">tools</span> people<br class="br"> can use</h1>
+ <p class="sub title-1">I'm Md. Zobayer, a Computer Science graduate from BRAC University. I build, test and deploy models for satellite imagery, language and forecasting, and every project below is live for you to try.</p>
+ <a class="btn p button-md" href="mailto:md.zobayer.personal@gmail.com"><svg class="i"><use href="#envelope-simple"/></svg>Email Zobayer</a>
+ <div class="proof">
+  <div><b class="heading-5 cu" style="--ac:#5EEAD4" data-to="3.81" data-dec="2">3.81</b><span class="caption-2 mute">CGPA out of 4.00</span></div>
+  <div><b class="heading-5 cu" style="--ac:#FF9A70" data-to="3">3</b><span class="caption-2 mute">deployed projects</span></div>
+  <div><b class="heading-5 cu" style="--ac:#5EEAD4" data-to="1" data-suf="M+">1M+</b><span class="caption-2 mute">hourly records processed</span></div>
+  <div><b class="heading-5 cu" style="--ac:#FF9A70" data-to="7" data-dec="1">7.0</b><span class="caption-2 mute">IELTS Academic</span></div>
+ </div>
+</div>
+<div class="stage"><div class="ring tilt"><div class="photo"><div class="f heading-1" role="img" aria-label="Portrait of Md. Zobayer">MZ<img src="images/zobayer.jpg" alt="Portrait of Md. Zobayer" width="826" height="1062" fetchpriority="high" onerror="this.remove()"></div></div></div>
+<div class="fc c1 caption-1"><svg class="i"><use href="#graduation-cap"/></svg>CGPA 3.81</div>
+<div class="fc c2 caption-1"><svg class="i"><use href="#stack"/></svg>3 live projects</div>
+<div class="fc c3 caption-1"><svg class="i"><use href="#map-pin"/></svg>Dhaka, Bangladesh</div></div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div class="tr caption-1"><span>Python</span><span>PyTorch</span><span>LightGBM</span><span>PySpark</span><span>Hugging Face</span><span>Streamlit</span><span>GeoPandas</span><span>SHAP</span><span>spaCy</span><span>Scikit learn</span><span>GitHub Actions</span><span>Rasterio</span><span>OpenCV</span><span>Flask</span></div></div>
+
+<section class="tag" aria-label="Approach"><div class="w">
+<p class="heading-3" id="tagline">I test every idea against a baseline, report what fails as clearly as what works, and ship the result as something anyone can open and try.</p>
+</div></section>
+
+<section class="alt" id="about"><i class="orb" aria-hidden="true" style="--oc:#5EEAD4;right:-10%;top:5%;width:360px;height:360px;opacity:.18"></i><div class="w">
+<div class="sh rv"><span class="caption-4 mute">Part 1 of 3</span><h2 class="heading-2">About me</h2><p class="body-3">Who I am, where I studied, what I'm doing now and where I want to go.</p></div>
+<div class="rv">
+<div class="tabs" role="tablist" aria-label="About me"></div>
+
+<div class="panel" data-t="Who I am">
+<div class="two"><div class="txt">
+<p class="body-3">Hello, I'm <b>Md. Zobayer</b>, a Computer Science and Engineering graduate from BRAC University in Dhaka, Bangladesh. I finished my degree in September 2026 with a CGPA of 3.81 out of 4.00.</p>
+<p class="body-3">I'm drawn to how intelligent systems learn from data and how that can solve practical and scientific problems. I like to understand the concept, try several approaches, evaluate them honestly and turn the best one into a working solution.</p>
+<p class="body-3">I'm a steady learner who enjoys unfamiliar areas, and I work comfortably across data preparation, modelling and building the application around it.</p></div>
+<div class="card"><h3 class="title-2">At a glance</h3>
+<ul class="body-6"><li>BSc in Computer Science and Engineering, 2026</li><li>Based in Dhaka, Bangladesh</li><li>Work spans vision, language, forecasting and biology</li><li>Python, PyTorch, PySpark and Streamlit</li><li>IELTS Academic 7.0</li></ul></div></div></div>
+
+<div class="panel" data-t="Education and honours">
+<div class="two"><div class="card"><h3 class="title-2">Timeline</h3>
+<div class="tl body-6">
+<div><time>Sep 2026</time><span>Completed BSc in Computer Science and Engineering, CGPA 3.81 over 136 credits</span></div>
+<div><time>Nov 2026</time><span>IELTS Academic 7.0: Listening 7.0, Reading 8.0, Writing 6.5, Speaking 6.0</span></div>
+<div><time>2025 to 2026</time><span>Undergraduate thesis in machine learning for computational biology, Grade A</span></div>
+<div><time>2022 to 2026</time><span>BRAC University, Dhaka</span></div>
+<div><time>2020</time><span>HSC, Residential Model College, GPA 5.00</span></div>
+<div><time>2018</time><span>SSC, Chakmoiram Model High School, GPA 5.00</span></div></div></div>
+<div class="card"><h3 class="title-2">Recognition and strongest courses</h3>
+<p class="body-6 soft"><b>Dean's List:</b> Fall 2022, Fall 2023, Summer 2024, Spring 2025, Summer 2025.</p>
+<p class="body-6 soft"><b>Vice Chancellor's List:</b> Spring 2024, Fall 2024.</p>
+<p class="body-6 soft">Semester GPA of 4.00 in Fall 2024 and Fall 2025.</p>
+<table class="body-6"><tr><th>Course</th><th>Grade</th></tr><tr><td>Artificial Intelligence</td><td>A+</td></tr><tr><td>Algorithms</td><td>A</td></tr><tr><td>Advanced Algorithms</td><td>A</td></tr><tr><td>Data Science: Coding with Real World Data</td><td>A</td></tr></table></div></div></div>
+
+<div class="panel" data-t="What I'm doing now">
+<div class="txt">
+<p class="body-3">Since graduating I've been widening and deepening my foundation: studying different machine learning and deep learning architectures, rebuilding them, and comparing how they behave on real problems.</p>
+<p class="body-3">I want to go beyond running existing models. I'm working on understanding their mechanisms and limits, and why one approach beats another in a given situation. Alongside that I keep up my programming, data analysis and mathematics.</p></div>
+<div class="g3" style="margin-top:var(--s300)">
+<div class="card"><div class="ic"><svg class="i"><use href="#brain"/></svg></div><h3 class="title-2">Studying architectures</h3><p class="body-6 soft">How models represent information and make predictions.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#flask"/></svg></div><h3 class="title-2">Running experiments</h3><p class="body-6 soft">Comparing approaches to see what each design choice changes.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#compass"/></svg></div><h3 class="title-2">Finding problems</h3><p class="body-6 soft">Looking for real problems where AI can help.</p></div></div></div>
+
+<div class="panel" data-t="Where I want to go">
+<div class="txt">
+<p class="body-3">I want to keep growing as an engineer and researcher, whether that is through postgraduate study, a research position or a machine learning role. What matters most to me is working with people who value curiosity, clear thinking and collaboration.</p>
+<p class="body-3">In the longer term I aim to contribute to meaningful work in AI, especially where strong computational foundations meet practical or scientific problems.</p>
+<p class="body-3">I believe progress comes from curiosity, consistency and a willingness to question what is already known. Building a model is only part of the job. Understanding why it works, and where it doesn't, matters just as much.</p></div></div>
+</div></div></section>
+
+<section id="bring"><i class="orb" aria-hidden="true" style="--oc:#FFC4A3;left:-8%;top:20%;width:340px;height:340px;opacity:.16"></i><div class="w">
+<div class="sh rv"><h2 class="heading-2">What I bring to a team</h2><p class="body-3">Five habits that show up in every project on this page.</p></div>
+<div class="g3 rv">
+<div class="card"><div class="ic"><svg class="i"><use href="#stack"/></svg></div><h3 class="title-2">From raw data to a live app</h3><p class="body-6 soft">I handle data preparation, modelling, evaluation and the interface. All three projects are deployed and open.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#chart-line-up"/></svg></div><h3 class="title-2">Evaluation I can defend</h3><p class="body-6 soft">I compare against baselines and external benchmarks, such as a persistence baseline and an independent DRAMP test, and I report where models fall short.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#shield-check"/></svg></div><h3 class="title-2">Models you can question</h3><p class="body-6 soft">Uncertainty from Monte Carlo Dropout and ensembles, and SHAP explanations, so results come with context.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3 class="title-2">Range across domains</h3><p class="body-6 soft">Radar imagery, customer text, time series and protein sequences, using PyTorch, LightGBM and PySpark.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#graduation-cap"/></svg></div><h3 class="title-2">A strong foundation</h3><p class="body-6 soft">CGPA 3.81, an A+ in Artificial Intelligence and A grades in Algorithms and Advanced Algorithms.</p></div>
+</div></div></section>
+
+<section class="alt" id="projects"><i class="orb" aria-hidden="true" style="--oc:#FF9A70;left:-10%;top:10%;width:400px;height:400px;opacity:.2"></i><i class="orb" aria-hidden="true" style="--oc:#FFD9C2;right:-8%;bottom:5%;width:300px;height:300px;opacity:.12;animation-delay:-8s"></i><div class="w">
+<div class="sh rv"><span class="caption-4 mute">Part 2 of 3</span><h2 class="heading-2">Projects and skills</h2><p class="body-3">What I've built, how it works, how well it performs and where it falls short. Pick a project and open its demo.</p></div>
+<div class="psel rv" role="tablist" aria-label="Projects"><button class="card pbtn" role="tab" id="pt0" aria-controls="pp0" style="--ac:#5EEAD4"><span class="caption-4 mute">Computer vision and geospatial</span><span class="heading-6">FloodSight</span><span class="body-6 soft">IoU 0.663 on the official test set</span></button><button class="card pbtn" role="tab" id="pt1" aria-controls="pp1" style="--ac:#FF9A70"><span class="caption-4 mute">Natural language processing</span><span class="heading-6">Review Intelligence</span><span class="body-6 soft">91.35% test accuracy on 22,500 reviews</span></button><button class="card pbtn" role="tab" id="pt2" aria-controls="pp2" style="--ac:#5EEAD4"><span class="caption-4 mute">Forecasting and data engineering</span><span class="heading-6">Air quality forecast</span><span class="body-6 soft">12 to 19% lower MAE than persistence</span></button></div>
+<div class="pp rv" role="tabpanel" id="pp0" aria-labelledby="pt0" style="--ac:#5EEAD4">
+<div class="pgrid"><div class="card"><h3 class="heading-5">FloodSight</h3><p class="body-3 soft">An end to end platform that turns Sentinel 1 radar imagery into flood maps, shows how sure the model is, and estimates the people and farmland exposed. Pixel masks become geographic results that someone can explore on a map and export for GIS.</p><div class="stats"><div><b class="heading-5">0.663</b><span class="caption-2 mute">test IoU</span></div><div><b class="heading-5">0.797</b><span class="caption-2 mute">test Dice</span></div><div><b class="heading-5">440</b><span class="caption-2 mute">usable samples</span></div></div><div class="btns"><a class="btn p button-sm" href="https://floodsight-3.streamlit.app/">Open live demo<svg class="i"><use href="#arrow-up-right"/></svg></a><a class="btn  button-sm" href="https://github.com/zobayerzo/floodsight">Source code<svg class="i"><use href="#arrow-up-right"/></svg></a></div></div>
+<div class="card"><h4 class="title-2">Results</h4><div class="tw"><table class="body-6"><tr><th>Metric</th><th>Validation</th><th>Test</th><th>Bolivia</th></tr><tr><td>IoU</td><td>0.6497</td><td>0.6629</td><td>0.6767</td></tr><tr><td>Dice</td><td>0.7877</td><td>0.7972</td><td>0.8071</td></tr><tr><td>Precision</td><td>n/a</td><td>0.8094</td><td>n/a</td></tr><tr><td>Recall</td><td>n/a</td><td>0.7855</td><td>n/a</td></tr></table></div><h4 class="title-3" style="margin-top:var(--s100)">Worked example: Ghana sample</h4><ul class="body-6"><li>4,503 predicted water pixels, about 44 ha or 1.72% of the area</li><li>Population exposure about 9.1 people, flagged partial coverage at 52.56%</li><li>1.05 ha of 926 ha cropland potentially exposed (0.11%), coverage adequate</li></ul></div></div>
+<div class="pgrid"><div class="card"><h4 class="title-2">How it works</h4><ol class="flow body-6"><li><span><b>Data.</b> Sen1Floods11 hand labelled set: 440 usable samples (251 train, 86 validation, 88 test) plus 15 held out Bolivia samples.</span></li><li><span><b>Preprocessing.</b> VV and VH radar channels, normalised with training only statistics, with invalid pixels masked out.</span></li><li><span><b>Model.</b> UNet with a ResNet34 encoder in PyTorch, 24.4M parameters, trained on a Colab T4 GPU. Best checkpoint at epoch 16.</span></li><li><span><b>Uncertainty.</b> Monte Carlo Dropout, 20 passes at 0.2 dropout, giving mean and variance maps.</span></li><li><span><b>Impact.</b> Area from GeoTIFF metadata, population exposure from WorldPop, cropland exposure from ESA WorldCover 2021.</span></li><li><span><b>App.</b> Streamlit with Folium maps, statistics, uncertainty layers, CSV and five GeoTIFF exports.</span></li></ol></div>
+<div class="card"><h4 class="title-2">What I'm upfront about</h4><ul class="body-6"><li>Predicted water is not always newly flooded land, since permanent water can be included.</li><li>MC Dropout variance is an uncertainty proxy, not a calibrated error probability.</li><li>Exposure figures are spatial overlap estimates, not verified damage.</li><li>WorldCover 2021 may differ from land cover at the time of an event.</li><li>Results may not hold in every unseen region or flood event.</li></ul><h4 class="title-3" style="margin-top:var(--s100)">Tools</h4><div class="chips caption-4"><span>PyTorch</span><span>Segmentation Models PyTorch</span><span>Rasterio</span><span>GeoPandas</span><span>Folium</span><span>Plotly</span><span>Streamlit</span><span>Google Colab</span></div></div></div></div><div class="pp rv" role="tabpanel" id="pp1" aria-labelledby="pt1" style="--ac:#FF9A70">
+<div class="pgrid"><div class="card"><h3 class="heading-5">Review Intelligence</h3><p class="body-3 soft">A review analytics platform that explains how customers feel and what they are talking about. It compares a classic baseline with a fine tuned transformer for overall sentiment, then adds aspect level analysis such as battery life or camera quality, all in an interactive dashboard.</p><div class="stats"><div><b class="heading-5">91.35%</b><span class="caption-2 mute">test accuracy</span></div><div><b class="heading-5">77.58%</b><span class="caption-2 mute">macro F1</span></div><div><b class="heading-5">149,998</b><span class="caption-2 mute">reviews</span></div></div><div class="btns"><a class="btn p button-sm" href="https://review-intelligence-zobazo2.streamlit.app/">Open live demo<svg class="i"><use href="#arrow-up-right"/></svg></a></div></div>
+<div class="card"><h4 class="title-2">Results</h4><div class="tw"><table class="body-6"><tr><th>Metric</th><th>TF IDF and Logistic Regression</th><th>Fine tuned DistilBERT</th></tr><tr><td>Accuracy</td><td>87.40%</td><td>91.35%</td></tr><tr><td>Macro F1</td><td>72.93%</td><td>77.58%</td></tr><tr><td>Weighted F1</td><td>88.48%</td><td>91.58%</td></tr><tr><td>Macro precision</td><td>70.57%</td><td>76.24%</td></tr><tr><td>Macro recall</td><td>76.97%</td><td>79.09%</td></tr></table></div><h4 class="title-3" style="margin-top:var(--s100)">Aspect pilot: 300 reviews</h4><ul class="body-6"><li>148 reviews had extracted aspects, giving 251 aspect level predictions</li><li>53.39% positive, 25.50% neutral and 21.12% negative</li><li>Aspect extraction regression suite passed 10 of 10 cases</li></ul></div></div>
+<div class="pgrid"><div class="card"><h4 class="title-2">How it works</h4><ol class="flow body-6"><li><span><b>Data.</b> Amazon Reviews 2023 from the McAuley Lab: three categories drawn from about 135.2M reviews by reservoir sampling, 50,000 each, 149,998 in total.</span></li><li><span><b>Labels.</b> Ratings mapped to sentiment: 1 to 2 stars negative, 3 neutral, 4 to 5 positive. Stratified split of 104,998 train, 22,500 validation and 22,500 test, stored as Parquet.</span></li><li><span><b>Baseline.</b> TF IDF with class weighted Logistic Regression.</span></li><li><span><b>Transformer.</b> DistilBERT fine tuned for three classes: 256 tokens, weighted loss, FP16 on a Colab T4, best checkpoint chosen by validation macro F1 at epoch 2.</span></li><li><span><b>Aspects.</b> spaCy phrase matching, noun chunks and rules extract aspects, then a DeBERTa v3 ABSA model scores each one.</span></li><li><span><b>Dashboard.</b> Streamlit and Plotly with eight sections, from an executive overview to a Live AI analysis page.</span></li></ol></div>
+<div class="card"><h4 class="title-2">What I'm upfront about</h4><ul class="body-6"><li>Sentiment labels come from star ratings, so they are weak labels, not manual annotations.</li><li>Neutral reviews are the hardest class for both models.</li><li>The aspect pipeline has not been checked against a manually annotated benchmark, and the pilot is small.</li><li>Equal sampling per category does not match real category proportions.</li><li>A random split does not prove generalisation to unseen product categories.</li></ul><h4 class="title-3" style="margin-top:var(--s100)">Tools</h4><div class="chips caption-4"><span>PyTorch</span><span>Hugging Face Transformers</span><span>DistilBERT</span><span>DeBERTa</span><span>spaCy</span><span>Scikit learn</span><span>Plotly</span><span>Streamlit</span></div></div></div></div><div class="pp rv" role="tabpanel" id="pp2" aria-labelledby="pt2" style="--ac:#5EEAD4">
+<div class="pgrid"><div class="card"><h3 class="heading-5">Air quality forecast</h3><p class="body-3 soft">An automated system that forecasts PM2.5 at 24, 48 and 72 hours for 30 cities including Dhaka. It covers the full lifecycle: data engineering, honest modelling against a hard baseline, explanation of the drivers, and a free public deployment that refreshes itself.</p><div class="stats"><div><b class="heading-5">12 to 19%</b><span class="caption-2 mute">lower MAE</span></div><div><b class="heading-5">17 to 22%</b><span class="caption-2 mute">lower RMSE</span></div><div><b class="heading-5">1.05M</b><span class="caption-2 mute">hourly rows</span></div></div><div class="btns"><a class="btn p button-sm" href="https://airqualityforecast-zobazo1.streamlit.app/?city=Dhaka">Open the Dhaka forecast<svg class="i"><use href="#arrow-up-right"/></svg></a></div></div>
+<div class="card"><h4 class="title-2">Results</h4><div class="tw"><table class="body-6"><tr><th>Horizon</th><th>Persistence MAE</th><th>LightGBM MAE</th><th>MAE cut</th><th>RMSE cut</th></tr><tr><td>24 hours</td><td>14.67</td><td>12.92</td><td>11.9%</td><td>17.2%</td></tr><tr><td>48 hours</td><td>17.58</td><td>14.60</td><td>17.0%</td><td>21.5%</td></tr><tr><td>72 hours</td><td>18.59</td><td>15.15</td><td>18.5%</td><td>22.1%</td></tr></table></div><h4 class="title-3" style="margin-top:var(--s100)">Dashboard highlights</h4><ul class="body-6"><li>Forecast gauge with an 80% range taken from the real test errors of each city</li><li>Time machine animation across 48 months and a what if lab for weather inputs</li><li>Dhaka test MAE of 12.9, 15.1 and 15.6 at 24, 48 and 72 hours</li></ul></div></div>
+<div class="pgrid"><div class="card"><h4 class="title-2">How it works</h4><ol class="flow body-6"><li><span><b>Collect.</b> Open Meteo air quality (CAMS) and weather (ERA5) APIs, with retries and resumable downloads: 1,049,760 hourly rows from Nov 2022 to Oct 2026.</span></li><li><span><b>Features.</b> PySpark window functions build lags up to 168 hours, rolling statistics, weather and calendar features: 1,044,720 rows with 45 features, using only past data to avoid leakage.</span></li><li><span><b>Split by time.</b> Train to Apr 2025, validate May to Oct 2025, test Nov 2025 to Oct 2026 (260,640 rows), with 72 hour gaps between sets.</span></li><li><span><b>Model.</b> One LightGBM regressor per horizon with city as a categorical feature, compared with a persistence baseline.</span></li><li><span><b>Explain.</b> SHAP shows about 70% of influence from recent PM2.5, 12% weather and 9% location. In Dhaka, 24 hour rainfall ranks among the top features.</span></li><li><span><b>Ship.</b> Streamlit with seven tabs and a live fetch cached for 15 minutes, plus a GitHub Actions snapshot every 3 hours as a fallback.</span></li></ol></div>
+<div class="card"><h4 class="title-2">What I'm upfront about</h4><ul class="body-6"><li>The data is modelled (CAMS and ERA5), not measured by ground stations.</li><li>Models are not retrained automatically, so performance may drift over time.</li><li>Training weather and live weather differ slightly, and the test covers one year.</li><li>Near real time only: the source data updates a few times a day.</li></ul><h4 class="title-3" style="margin-top:var(--s100)">Tools</h4><div class="chips caption-4"><span>PySpark</span><span>LightGBM</span><span>SHAP</span><span>Pandas</span><span>Streamlit</span><span>Plotly</span><span>GitHub Actions</span><span>Open Meteo</span></div></div></div></div>
+<div class="sh rv" style="margin:var(--s700) 0 var(--s400)"><h3 class="heading-5">Technical skills</h3></div>
+<div class="g3 rv">
+<div class="card"><h4 class="title-3">Programming</h4><div class="chips caption-4"><span>Python</span><span>JavaScript</span><span>PHP</span><span>C</span></div></div>
+<div class="card"><h4 class="title-3">Machine learning</h4><div class="chips caption-4"><span>PyTorch</span><span>Scikit learn</span><span>LightGBM</span><span>Transformers</span><span>DistilBERT</span><span>DeBERTa</span><span>spaCy</span><span>SHAP</span></div></div>
+<div class="card"><h4 class="title-3">Data and geospatial</h4><div class="chips caption-4"><span>Pandas</span><span>NumPy</span><span>PySpark</span><span>Rasterio</span><span>GeoPandas</span><span>OpenCV</span></div></div>
+<div class="card"><h4 class="title-3">Apps and visualization</h4><div class="chips caption-4"><span>Streamlit</span><span>Plotly</span><span>Folium</span></div></div>
+<div class="card"><h4 class="title-3">Web and software</h4><div class="chips caption-4"><span>HTML5</span><span>CSS3</span><span>Laravel</span><span>Flask</span><span>REST APIs</span><span>MVC</span></div></div>
+<div class="card"><h4 class="title-3">Databases and tools</h4><div class="chips caption-4"><span>MySQL</span><span>MongoDB</span><span>Git</span><span>GitHub Actions</span><span>Colab</span><span>LaTeX</span><span>MATLAB</span></div></div>
+</div>
+<p class="body-6 mute rv" style="margin-top:var(--s200)">Additional training: DataCamp courses in Intermediate Python, Data Manipulation with Pandas, Exploratory Data Analysis, Cleaning Data and Statistics in Python.</p>
+</div></section>
+
+<section id="how"><div class="w">
+<div class="sh rv"><h2 class="heading-2">How I work on a problem</h2><p class="body-3">The same three steps run through every project above.</p></div>
+<div class="g3 rv steps">
+<div class="card step"><div class="n body-4">1</div><h3 class="title-2">Frame the question</h3><p class="body-6 soft">Decide what is being predicted, what the data can support and how success will be measured before any model is chosen.</p></div>
+<div class="card step"><div class="n body-4">2</div><h3 class="title-2">Build and compare</h3><p class="body-6 soft">Start from a simple baseline, add complexity step by step and check on held out and external data that each step earns its place.</p></div>
+<div class="card step"><div class="n body-4">3</div><h3 class="title-2">Ship and explain</h3><p class="body-6 soft">Wrap the model in an app, show its uncertainty and explanations, and write down its limits so others can trust it appropriately.</p></div>
+</div></div></section>
+
+<section class="alt" id="research"><i class="orb" aria-hidden="true" style="--oc:#2DD4BF;right:-10%;top:8%;width:360px;height:360px;opacity:.14"></i><div class="w">
+<div class="sh rv"><span class="caption-4 mute">Part 3 of 3</span><h2 class="heading-2">Research and exploration</h2><p class="body-3">What I've researched, what I'm exploring and what I want to investigate next.</p></div>
+<div class="rv">
+<div class="tabs" role="tablist" aria-label="Research and exploration"></div>
+
+<div class="panel" data-t="Research experience"><div class="txt">
+<p class="body-3">My first substantial research experience was my undergraduate thesis at BRAC University, where I worked in a team applying machine learning to computational biology.</p>
+<p class="body-3">It taught me how to turn a scientific question into a computational task: reviewing approaches, working with research datasets, designing model architectures and evaluating predictions.</p>
+<p class="body-3">It also showed me that research is more than a good score. It needs careful problem formulation, sound methodological choices, critical evaluation and an honest view of a method's limits.</p></div></div>
+
+<div class="panel" data-t="Undergraduate thesis">
+<div class="two"><div class="card"><span class="caption-4 mute">BRAC University, 2025 to 2026, group thesis, Grade A</span>
+<h3 class="heading-6">Species conditioned prediction of antibacterial potency</h3>
+<p class="body-6 soft">A Biophysical Fusion Framework for Species Conditioned Antibacterial Minimum Inhibitory Concentration (MIC) Prediction. The work predicts how strongly an antimicrobial peptide acts against a given bacterial species. It fuses protein language model (ESM2) embeddings, biophysical descriptors and learnable species embeddings, and uses an ensemble of five models for prediction and uncertainty.</p>
+<p class="body-6 soft">Performance dropped on independent data and on novel peptide sequences, which taught me a lot about generalization and honest evaluation.</p>
+<p class="caption-2 mute">Authors: Md. Dhokhan Kamal, Ummay Saiba, Md. Zobayer, Tahsin Binta Towhid.</p>
+<a class="btn button-sm" href="documents/Undergraduate-Thesis.pdf">Read the thesis PDF<svg class="i"><use href="#arrow-up-right"/></svg></a></div>
+<div class="card"><h3 class="title-2">Key numbers</h3>
+<div class="stats"><div><b class="heading-5">32,607</b><span class="caption-2 mute">activity records</span></div><div><b class="heading-5">6,148</b><span class="caption-2 mute">unique peptides</span></div><div><b class="heading-5">286</b><span class="caption-2 mute">bacterial species</span></div></div>
+<div class="stats"><div><b class="heading-5">0.3625</b><span class="caption-2 mute">internal test MAE</span></div><div><b class="heading-5">0.6152</b><span class="caption-2 mute">external DRAMP MAE</span></div></div>
+<p class="body-6 soft">Skills practised: protein language models, feature engineering, multimodal fusion, ensembles and benchmark evaluation.</p></div></div></div>
+
+<div class="panel" data-t="Exploring now"><div class="txt">
+<p class="body-3">Alongside completed work, I'm independently exploring different machine learning and deep learning models and looking for problems where they can help. This is learning and preparation, and I'm not claiming new published research.</p></div>
+<div class="g2" style="margin-top:var(--s200)">
+<div class="card"><h3 class="title-2">Architectures</h3><p class="body-6 soft">How different models process information, learn representations and make predictions.</p></div>
+<div class="card"><h3 class="title-2">Experiments</h3><p class="body-6 soft">Comparing approaches to see how design choices change performance.</p></div>
+<div class="card"><h3 class="title-2">Real problems</h3><p class="body-6 soft">Finding practical, scientific or interdisciplinary problems where AI could be useful.</p></div>
+<div class="card"><h3 class="title-2">Limitations</h3><p class="body-6 soft">Generalization, data availability, efficiency, interpretability and reliability.</p></div></div></div>
+
+<div class="panel" data-t="Interests"><div class="txt">
+<p class="body-3">My interests are still evolving, and I'm glad to work on problems that fit the team I join.</p></div>
+<div class="g3" style="margin-top:var(--s200)">
+<div class="card"><h3 class="title-2">Machine learning and deep learning</h3><p class="body-6 soft">Learning algorithms, architectures and optimization.</p></div>
+<div class="card"><h3 class="title-2">Representation learning</h3><p class="body-6 soft">How models learn useful representations and how they shape downstream tasks.</p></div>
+<div class="card"><h3 class="title-2">Multimodal learning and fusion</h3><p class="body-6 soft">Combining complementary sources of information.</p></div>
+<div class="card"><h3 class="title-2">Reliable and explainable AI</h3><p class="body-6 soft">Interpretability, uncertainty and generalization.</p></div>
+<div class="card"><h3 class="title-2">Applied and interdisciplinary AI</h3><p class="body-6 soft">Scientific, environmental, biological and other real world problems.</p></div></div></div>
+</div></div></section>
+
+<section id="faq"><div class="w">
+<div class="sh rv"><h2 class="heading-2">Questions people ask</h2><p class="body-3">Short answers before you get in touch.</p></div>
+<div class="faq rv">
+<details><summary class="title-2">What kind of work are you looking for?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">I'm open to research positions, postgraduate study and machine learning or data roles. I'm most useful where a problem needs data preparation, modelling, honest evaluation and a working interface.</p></details>
+<details><summary class="title-2">What is your strongest technical area?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">Applied machine learning in Python: PyTorch for deep learning, LightGBM for tabular and forecasting work, and Hugging Face for language models, with Streamlit to deliver the result.</p></details>
+<details><summary class="title-2">Can I try your projects?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">Yes. FloodSight, Review Intelligence and the air quality forecast are all deployed, and each has a link in the projects section. Free hosting can take a few seconds to wake up.</p></details>
+<details><summary class="title-2">Have you published research?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">Not yet. My research experience is an undergraduate group thesis completed in 2025 to 2026 with a Grade A, and the full PDF is linked in the research section.</p></details>
+<details><summary class="title-2">When did you graduate, and with what result?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">I completed my BSc in Computer Science and Engineering at BRAC University in September 2026 with a CGPA of 3.81 out of 4.00 over 136 credits.</p></details>
+<details><summary class="title-2">What is your English proficiency?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">IELTS Academic overall 7.0, taken on 21 November 2026: Listening 7.0, Reading 8.0, Writing 6.5 and Speaking 6.0.</p></details>
+<details><summary class="title-2">Where are you based, and what is the best way to reach you?<svg class="i"><use href="#plus"/></svg></summary><p class="body-3">I'm based in Dhaka, Bangladesh. Email is best, and you can also find me on LinkedIn and GitHub. Tell me about the role or research area and I'll reply with how I can help.</p></details>
+</div></div></section>
+
+<section class="alt cta" id="contact"><i class="orb" aria-hidden="true" style="--oc:#FF9A70;left:10%;top:-10%;width:420px;height:420px"></i><i class="orb" aria-hidden="true" style="--oc:#5EEAD4;right:5%;bottom:-15%;width:380px;height:380px;animation-delay:-9s"></i><div class="w">
+<div class="sh rv"><h2 class="heading-2">Let's talk about your problem</h2><p class="body-3">Whether you're hiring, supervising research or building something, send a short note and I'll get back to you.</p></div>
+<div class="cbox rv">
+<span class="caption-4 mute" style="display:block;margin-bottom:var(--s100)">Email me directly</span>
+<a class="mailbig heading-3" href="mailto:md.zobayer.personal@gmail.com">md.zobayer.personal@gmail.com</a>
+<div class="contact"><a class="btn p button-md" href="mailto:md.zobayer.personal@gmail.com"><svg class="i"><use href="#envelope-simple"/></svg>Email Zobayer</a>
+<button class="btn button-md" id="copy" type="button"><svg class="i"><use href="#copy"/></svg>Copy email</button>
+<a class="btn button-md" href="https://www.linkedin.com/in/md-zobayer-788032333/"><svg class="i"><use href="#linkedin-logo"/></svg>LinkedIn</a>
+<a class="btn button-md" href="https://github.com/ZobayerZo"><svg class="i"><use href="#github-logo"/></svg>GitHub</a>
+<a class="btn button-md" href="documents/CV.pdf"><svg class="i"><use href="#download-simple"/></svg>Download CV</a></div>
+<p id="cm" class="caption-1" role="status" aria-live="polite"></p>
+</div>
+</div></section>
+</main>
+
+<footer><div class="w body-6"><span>© 2026 Md. Zobayer. Dhaka, Bangladesh.</span>
+<div class="fl"><a href="https://www.linkedin.com/in/md-zobayer-788032333/" aria-label="LinkedIn"><svg class="i"><use href="#linkedin-logo"/></svg></a><a href="https://github.com/ZobayerZo" aria-label="GitHub"><svg class="i"><use href="#github-logo"/></svg></a><button data-d="privacy">Privacy</button><button data-d="terms">Terms</button><a href="#top">Back to top</a></div></div></footer>
+
+<dialog id="privacy" aria-labelledby="ph"><h2 class="heading-5" id="ph">Privacy</h2><p class="body-3">This site sets no cookies and runs no analytics. It loads its typeface from Google Fonts, which may receive your IP address. If you email me, I'll use your address only to reply.</p><form method="dialog"><button class="btn button-sm">Close</button></form></dialog>
+<dialog id="terms" aria-labelledby="th"><h2 class="heading-5" id="th">Terms</h2><p class="body-3">The text and design of this site belong to Md. Zobayer. The linked demos run on third party hosting and are provided as they are, for demonstration only.</p><form method="dialog"><button class="btn button-sm">Close</button></form></dialog>
+
+<script>
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* tabs */
+document.querySelectorAll('.tabs').forEach((bar,si)=>{
+ const ps=[...bar.parentElement.querySelectorAll('.panel')],bs=[];
+ const show=i=>{ps.forEach((p,j)=>p.hidden=j!==i);bs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1})};
+ ps.forEach((p,i)=>{const b=document.createElement('button');b.role='tab';b.textContent=p.dataset.t;b.id=`t${si}${i}`;p.id=`p${si}${i}`;
+  p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);b.setAttribute('aria-controls',p.id);
+  b.onclick=()=>show(i);
+  b.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=(i+k+ps.length)%ps.length;show(n);bs[n].focus()}};
+  bs.push(b);bar.append(b)});show(0)});
+/* reveals, once */
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>rio.observe(el));
+/* tagline word by word */
+const tl=document.getElementById('tagline');
+tl.innerHTML=tl.textContent.split(' ').map(w=>`<span class="wd">${w}</span>`).join(' ');
+if(rm)tl.querySelectorAll('.wd').forEach(w=>w.classList.add('on'));
+else{const wio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('on');wio.unobserve(e.target)}}),{rootMargin:'0px 0px -35% 0px'});
+ tl.querySelectorAll('.wd').forEach(w=>wio.observe(w))}
+/* mobile menu */
+const tg=document.querySelector('.tg'),mm=document.getElementById('mm');
+const setM=o=>{mm.classList.toggle('o',o);tg.setAttribute('aria-expanded',o);tg.setAttribute('aria-label',o?'Close menu':'Open menu');mm.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':''};
+tg.onclick=()=>setM(!mm.classList.contains('o'));
+mm.onclick=e=>{if(e.target.closest('a'))setM(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setM(false)});
+/* current section in nav */
+const links=[...document.querySelectorAll('.nav .links a')];
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-40% 0px -55% 0px'});
+['about','projects','research','faq','contact'].forEach(id=>sio.observe(document.getElementById(id)));
+/* scroll progress */
+const bar=document.querySelector('.prog i');let tk=false;
+const pg=()=>{const h=document.documentElement;bar.style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`;tk=false};
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(pg)}},{passive:true});pg();
+/* count up */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.to,d=+(el.dataset.dec||0),s=el.dataset.suf||'';
+ if(rm){return}const t0=performance.now();const f=n=>{const k=Math.min(1,(n-t0)/1400),v=to*(1-Math.pow(1-k,4));el.textContent=v.toFixed(d)+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}));
+document.querySelectorAll('.cu').forEach(el=>cio.observe(el));
+/* card spotlight */
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+/* photo tilt */
+const ring=document.querySelector('.tilt');
+if(ring&&!rm&&matchMedia('(pointer:fine)').matches){const st=ring.parentElement;
+ st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;ring.style.transform=`perspective(900px) rotateY(${x*10}deg) rotateX(${-y*10}deg)`});
+ st.addEventListener('pointerleave',()=>ring.style.transform='')}
+/* marquee loop */
+const tr=document.querySelector('.mq .tr');if(tr&&!rm)tr.innerHTML+=tr.innerHTML;
+/* copy email */
+const cp=document.getElementById('copy'),cm=document.getElementById('cm');
+cp.onclick=async()=>{const m='md.zobayer.personal@gmail.com';try{await navigator.clipboard.writeText(m);cm.textContent='Email address copied to your clipboard.'}catch{cm.textContent='Copy failed. Select the address above and copy it.'}};
+/* tagline accents */
+const acc={baseline:'#5EEAD4',fails:'#FF9A70',works:'#5EEAD4',ship:'#FF9A70',try:'#5EEAD4'};
+tl.querySelectorAll('.wd').forEach(w=>{const k=w.textContent.replace(/[^a-z]/gi,'').toLowerCase();if(acc[k])w.style.color=acc[k]});
+/* project selector */
+{const bs=[...document.querySelectorAll('.pbtn')],ps=[...document.querySelectorAll('.pp')];
+const sh=i=>{ps.forEach((p,j)=>p.hidden=j!==i);bs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1})};
+bs.forEach((b,i)=>{b.onclick=()=>sh(i);b.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=(i+k+bs.length)%bs.length;sh(n);bs[n].focus()}}});sh(0)}
+/* dialogs */
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.d).showModal());
+</script>
+</body>
+</html>
